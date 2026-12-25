@@ -1,0 +1,25 @@
+{
+  "name": "l8_nodebase",
+  "version": "1.0.0",
+  "description": "ЛР8 Node.js Base",
+  "main": "index.js",
+  "scripts": {
+    "start": "cross-env NODE_ENV=development dotenv -e .env.development -- nodemon index.js",
+    "build": "cross-env NODE_ENV=production dotenv -e .env.production -- node modeTask.js",
+    "deploy": "cross-env NODE_ENV=domain dotenv -e .env.domain -- node modeTask.js",
+    "bcrypt": "node scripTask.js",
+    "use": "node use.js",
+    "osModule":"node osModule.js",
+    "fileSystemModule": "node fileSystemModule.js",
+    "scripTask": "node scripTask.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "dotenv": "^16.3.1",
+    "nodemon": "^3.0.1"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3",
+    "dotenv-cli": "^7.3.0"
+  }
+}
